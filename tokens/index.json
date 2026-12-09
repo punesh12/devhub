@@ -1,0 +1,12 @@
+{
+  "colors": "./colors.json",
+  "typography": "./typography.json",
+  "spacing": "./spacing.json",
+  "radius": "./radius.json",
+  "shadows": "./shadows.json",
+  "motion": "./motion.json",
+  "layout": "./layout.json",
+  "zIndex": "./z-index.json",
+  "breakpoints": "./breakpoints.json",
+  "semantic": "./semantic.json"
+}

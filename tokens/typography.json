@@ -1,0 +1,51 @@
+{
+  "families": {
+    "sans": "var(--font-inter), ui-sans-serif, system-ui, sans-serif",
+    "mono": "var(--font-jetbrains-mono), ui-monospace, Menlo, Monaco, Consolas, monospace"
+  },
+  "display": {
+    "fontSize": { "mobile": "2rem", "desktop": "3rem" },
+    "lineHeight": { "mobile": "2.5rem", "desktop": "3.5rem" },
+    "fontWeight": 700,
+    "letterSpacing": "-0.03em"
+  },
+  "headlineLg": {
+    "fontSize": { "mobile": "1.5rem", "desktop": "2rem" },
+    "lineHeight": { "mobile": "2rem", "desktop": "2.5rem" },
+    "fontWeight": 600,
+    "letterSpacing": "-0.02em"
+  },
+  "headlineMd": {
+    "fontSize": "1.5rem",
+    "lineHeight": "2rem",
+    "fontWeight": 600,
+    "letterSpacing": "-0.015em"
+  },
+  "headlineSm": {
+    "fontSize": "1.125rem",
+    "lineHeight": "1.625rem",
+    "fontWeight": 600,
+    "letterSpacing": "-0.01em"
+  },
+  "bodyLg": {
+    "fontSize": "1rem",
+    "lineHeight": "1.5rem",
+    "fontWeight": 400
+  },
+  "bodyMd": {
+    "fontSize": "0.875rem",
+    "lineHeight": "1.375rem",
+    "fontWeight": 400
+  },
+  "bodySm": {
+    "fontSize": "0.75rem",
+    "lineHeight": "1.125rem",
+    "fontWeight": 400
+  },
+  "labelCaps": {
+    "fontSize": "0.6875rem",
+    "lineHeight": "0.875rem",
+    "fontWeight": 600,
+    "letterSpacing": "0.06em"
+  }
+}

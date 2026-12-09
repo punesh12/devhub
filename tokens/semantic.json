@@ -1,0 +1,34 @@
+{
+  "button": {
+    "primaryBg": "var(--primary-strong)",
+    "primaryFg": "var(--on-primary)",
+    "secondaryBg": "var(--surface-low)",
+    "secondaryFg": "var(--on-surface)",
+    "secondaryBorder": "var(--outline-subtle)",
+    "ghostFg": "var(--on-surface-muted)"
+  },
+  "card": {
+    "bg": "var(--surface-low)",
+    "border": "var(--outline-subtle)",
+    "radius": "var(--radius-2xl)"
+  },
+  "input": {
+    "bg": "var(--surface-dim)",
+    "border": "var(--outline-subtle)",
+    "fg": "var(--on-surface)",
+    "placeholder": "var(--on-surface-muted)"
+  },
+  "navbar": {
+    "bg": "transparent",
+    "bgScrolled": "color-mix(in srgb, var(--surface) 95%, transparent)",
+    "border": "var(--outline-subtle)",
+    "textActive": "var(--on-surface)",
+    "textInactive": "var(--on-surface-muted)",
+    "underline": "var(--primary)"
+  },
+  "themeToggle": {
+    "system": "var(--primary)",
+    "light": "var(--amber)",
+    "dark": "var(--tertiary)"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "hoverMs": 200,
+  "pageMs": 300,
+  "revealMs": 500,
+  "themeMs": 300,
+  "themeRevealMs": 500,
+  "easeOut": "cubic-bezier(0.16, 1, 0.3, 1)",
+  "lenisDuration": 1.1
+}

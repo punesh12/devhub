@@ -1,0 +1,13 @@
+{
+  "space2xs": "0.125rem",
+  "spaceXs": "0.25rem",
+  "spaceSm": "0.5rem",
+  "spaceMd": "0.75rem",
+  "spaceBase": "1rem",
+  "spaceLg": "1.5rem",
+  "spaceXl": "2rem",
+  "space2xl": "3rem",
+  "space3xl": "4rem",
+  "gutterMobile": "1rem",
+  "gutterDesktop": "1.5rem"
+}

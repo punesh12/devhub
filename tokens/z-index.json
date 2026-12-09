@@ -1,0 +1,7 @@
+{
+  "base": 0,
+  "sticky": 20,
+  "navbar": 50,
+  "modal": 60,
+  "toast": 70
+}
